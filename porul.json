@@ -1,0 +1,492 @@
+{
+  "39": {
+    "name": "இறைமாட்சி (The Greatness of a King)",
+    "range": [
+      381,
+      390
+    ]
+  },
+  "40": {
+    "name": "கல்வி (Learning)",
+    "range": [
+      391,
+      400
+    ]
+  },
+  "41": {
+    "name": "கல்லாமை (Ignorance)",
+    "range": [
+      401,
+      410
+    ]
+  },
+  "42": {
+    "name": "கேள்வி (Listening)",
+    "range": [
+      411,
+      420
+    ]
+  },
+  "43": {
+    "name": "அறிவுடைமை (Wisdom)",
+    "range": [
+      421,
+      430
+    ]
+  },
+  "44": {
+    "name": "குற்றங்கடிதல் (Avoiding Faults)",
+    "range": [
+      431,
+      440
+    ]
+  },
+  "45": {
+    "name": "பெரியாரைத் துணைக்கோடல் (Seeking the Support of the Great)",
+    "range": [
+      441,
+      450
+    ]
+  },
+  "46": {
+    "name": "சிற்றினம் சேராமை (Avoiding Mean Associations)",
+    "range": [
+      451,
+      460
+    ]
+  },
+  "47": {
+    "name": "தெரிந்துசெயல்வகை (Acting after Due Consideration)",
+    "range": [
+      461,
+      470
+    ]
+  },
+  "48": {
+    "name": "வலியறிதல் (Knowing One’s Strength)",
+    "range": [
+      471,
+      480
+    ]
+  },
+  "49": {
+    "name": "காலமறிதல் (Knowing the Right Time)",
+    "range": [
+      481,
+      490
+    ]
+  },
+  "50": {
+    "name": "இடனறிதல் (Knowing the Place)",
+    "range": [
+      491,
+      500
+    ]
+  },
+  "51": {
+    "name": "தெரிந்துதெளிதல் (Judging and Deciding)",
+    "range": [
+      501,
+      510
+    ]
+  },
+  "52": {
+    "name": "தெரிந்து வினையாடல் (Deliberate Action)",
+    "range": [
+      511,
+      520
+    ]
+  },
+  "53": {
+    "name": "சுற்றந்தழால் (Cherishing Kindred)",
+    "range": [
+      521,
+      530
+    ]
+  },
+  "54": {
+    "name": "பொச்சாவாமை (Avoiding Faulty Conduct)",
+    "range": [
+      531,
+      540
+    ]
+  },
+  "55": {
+    "name": "செங்கோன்மை (Just Rule)",
+    "range": [
+      541,
+      550
+    ]
+  },
+  "56": {
+    "name": "கொடுங்கோன்மை (Tyranny)",
+    "range": [
+      551,
+      560
+    ]
+  },
+  "57": {
+    "name": "வெருவந்த செய்யாமை (Avoiding Cruelty)",
+    "range": [
+      561,
+      570
+    ]
+  },
+  "58": {
+    "name": "கண்ணோட்டம் (Kindly Look)",
+    "range": [
+      571,
+      580
+    ]
+  },
+  "59": {
+    "name": "ஒற்றாடல் (Spies)",
+    "range": [
+      581,
+      590
+    ]
+  },
+  "60": {
+    "name": "ஊக்கமுடைமை (Energy)",
+    "range": [
+      591,
+      600
+    ]
+  },
+  "61": {
+    "name": "மடியின்மை (Avoiding Laziness)",
+    "range": [
+      601,
+      610
+    ]
+  },
+  "62": {
+    "name": "ஆள்வினையுடைமை (Executive Ability)",
+    "range": [
+      611,
+      620
+    ]
+  },
+  "63": {
+    "name": "இடுக்கண் அழியாமை (Perseverance in Adversity)",
+    "range": [
+      621,
+      630
+    ]
+  },
+  "64": {
+    "name": "அமைச்சு (The Minister)",
+    "range": [
+      631,
+      640
+    ]
+  },
+  "65": {
+    "name": "சொல்வன்மை (Power of Speech)",
+    "range": [
+      641,
+      650
+    ]
+  },
+  "66": {
+    "name": "வினைத்தூய்மை (Purity in Action)",
+    "range": [
+      651,
+      660
+    ]
+  },
+  "67": {
+    "name": "வினைத்திட்பம் (Firmness in Action)",
+    "range": [
+      661,
+      670
+    ]
+  },
+  "68": {
+    "name": "வினைசெயல்வகை (Mode of Action)",
+    "range": [
+      671,
+      680
+    ]
+  },
+  "69": {
+    "name": "தூது (The Envoy)",
+    "range": [
+      681,
+      690
+    ]
+  },
+  "70": {
+    "name": "மன்னரைச் சேர்ந்தொழுகல் (Conduct before Kings)",
+    "range": [
+      691,
+      700
+    ]
+  },
+  "71": {
+    "name": "குறிப்பறிதல் (Understanding Hints)",
+    "range": [
+      701,
+      710
+    ]
+  },
+  "72": {
+    "name": "அவையறிதல் (Knowing the Assembly)",
+    "range": [
+      711,
+      720
+    ]
+  },
+  "73": {
+    "name": "அவையஞ்சாமை (Fearlessness in Assembly)",
+    "range": [
+      721,
+      730
+    ]
+  },
+  "74": {
+    "name": "நாடு (The Country)",
+    "range": [
+      731,
+      740
+    ]
+  },
+  "75": {
+    "name": "அரண் (Fortification)",
+    "range": [
+      741,
+      750
+    ]
+  },
+  "76": {
+    "name": "பொருள் செயல்வகை (Acquiring Wealth)",
+    "range": [
+      751,
+      760
+    ]
+  },
+  "77": {
+    "name": "படைமாட்சி (Military Strength)",
+    "range": [
+      761,
+      770
+    ]
+  },
+  "78": {
+    "name": "படைச்செருக்கு (Military Pride)",
+    "range": [
+      771,
+      780
+    ]
+  },
+  "79": {
+    "name": "நட்பு (Friendship)",
+    "range": [
+      781,
+      790
+    ]
+  },
+  "80": {
+    "name": "நட்பாராய்தல் (Testing Friendship)",
+    "range": [
+      791,
+      800
+    ]
+  },
+  "81": {
+    "name": "பழைமை (Old Friendship)",
+    "range": [
+      801,
+      810
+    ]
+  },
+  "82": {
+    "name": "தீ நட்பு (False Friendship)",
+    "range": [
+      811,
+      820
+    ]
+  },
+  "83": {
+    "name": "கூடா நட்பு (Unworthy Friendship)",
+    "range": [
+      821,
+      830
+    ]
+  },
+  "84": {
+    "name": "பேதைமை (Folly)",
+    "range": [
+      831,
+      840
+    ]
+  },
+  "85": {
+    "name": "புல்லறிவாண்மை (Ignorant Wisdom)",
+    "range": [
+      841,
+      850
+    ]
+  },
+  "86": {
+    "name": "இகல் (Hatred)",
+    "range": [
+      851,
+      860
+    ]
+  },
+  "87": {
+    "name": "பகைமாட்சி (The Strength of Enemies)",
+    "range": [
+      861,
+      870
+    ]
+  },
+  "88": {
+    "name": "பகைத்திறம் தெரிதல் (Knowing the Enemy)",
+    "range": [
+      871,
+      880
+    ]
+  },
+  "89": {
+    "name": "உட்பகை (Internal Enmity)",
+    "range": [
+      881,
+      890
+    ]
+  },
+  "90": {
+    "name": "பெரியாரைப் பிழையாமை (Avoiding Offence to the Great)",
+    "range": [
+      891,
+      900
+    ]
+  },
+  "91": {
+    "name": "பெண்வழிச்சேறல் (Falling for Women)",
+    "range": [
+      901,
+      910
+    ]
+  },
+  "92": {
+    "name": "வரைவின் மகளிர் (Wanton Women)",
+    "range": [
+      911,
+      920
+    ]
+  },
+  "93": {
+    "name": "கள்ளுண்ணாமை (Avoiding Drink)",
+    "range": [
+      921,
+      930
+    ]
+  },
+  "94": {
+    "name": "சூது (Gambling)",
+    "range": [
+      931,
+      940
+    ]
+  },
+  "95": {
+    "name": "மருந்து (Medicine)",
+    "range": [
+      941,
+      950
+    ]
+  },
+  "96": {
+    "name": "குடிமை (Nobility)",
+    "range": [
+      951,
+      960
+    ]
+  },
+  "97": {
+    "name": "மானம் (Honour)",
+    "range": [
+      961,
+      970
+    ]
+  },
+  "98": {
+    "name": "பெருமை (Greatness)",
+    "range": [
+      971,
+      980
+    ]
+  },
+  "99": {
+    "name": "சான்றாண்மை (Perfect Character)",
+    "range": [
+      981,
+      990
+    ]
+  },
+  "100": {
+    "name": "பண்புடைமை (Courtesy)",
+    "range": [
+      991,
+      1000
+    ]
+  },
+  "101": {
+    "name": "நன்றியில் செல்வம் (Wealth without Beneficence)",
+    "range": [
+      1001,
+      1010
+    ]
+  },
+  "102": {
+    "name": "நாணுடைமை (Modesty)",
+    "range": [
+      1011,
+      1020
+    ]
+  },
+  "103": {
+    "name": "குடிசெயல்வகை (Family Life)",
+    "range": [
+      1021,
+      1030
+    ]
+  },
+  "104": {
+    "name": "உழவு (Agriculture)",
+    "range": [
+      1031,
+      1040
+    ]
+  },
+  "105": {
+    "name": "நல்குரவு (Poverty)",
+    "range": [
+      1041,
+      1050
+    ]
+  },
+  "106": {
+    "name": "இரவச்சம் (Begging)",
+    "range": [
+      1051,
+      1060
+    ]
+  },
+  "107": {
+    "name": "இரவு (Shame of Begging)",
+    "range": [
+      1061,
+      1070
+    ]
+  },
+  "108": {
+    "name": "கயமை (Baseness)",
+    "range": [
+      1071,
+      1080
+    ]
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "1": {
+    "name": "கடவுள் வாழ்த்து (Praise of God)",
+    "range": [
+      1,
+      10
+    ]
+  },
+  "2": {
+    "name": "வான்சிறப்பு (The Blessing of Rain)",
+    "range": [
+      11,
+      20
+    ]
+  },
+  "3": {
+    "name": "நீத்தார் பெருமை (The Greatness of Ascetics)",
+    "range": [
+      21,
+      30
+    ]
+  },
+  "4": {
+    "name": "அறன் வலியுறுத்தல் (Assertion of Virtue)",
+    "range": [
+      31,
+      40
+    ]
+  },
+  "5": {
+    "name": "இல்வாழ்க்கை (Domestic Life)",
+    "range": [
+      41,
+      50
+    ]
+  },
+  "6": {
+    "name": "வாழ்க்கைத் துணைநலம் (The Worth of a Wife)",
+    "range": [
+      51,
+      60
+    ]
+  },
+  "7": {
+    "name": "மக்கட்பேறு (The Blessing of Children)",
+    "range": [
+      61,
+      70
+    ]
+  },
+  "8": {
+    "name": "அன்புடைமை (Possession of Love)",
+    "range": [
+      71,
+      80
+    ]
+  },
+  "9": {
+    "name": "விருந்தோம்பல் (Hospitality)",
+    "range": [
+      81,
+      90
+    ]
+  },
+  "10": {
+    "name": "இனியவை கூறல் (Sweet Words)",
+    "range": [
+      91,
+      100
+    ]
+  },
+  "11": {
+    "name": "செய்ந்நன்றியறிதல் (Gratitude)",
+    "range": [
+      101,
+      110
+    ]
+  },
+  "12": {
+    "name": "நடுவுநிலைமை (Equity)",
+    "range": [
+      111,
+      120
+    ]
+  },
+  "13": {
+    "name": "அடக்கமுடைமை (Self-Control)",
+    "range": [
+      121,
+      130
+    ]
+  },
+  "14": {
+    "name": "ஒழுக்கமுடைமை (Good Conduct)",
+    "range": [
+      131,
+      140
+    ]
+  },
+  "15": {
+    "name": "பிறனில் விழையாமை (Not Coveting Another’s Wife)",
+    "range": [
+      141,
+      150
+    ]
+  },
+  "16": {
+    "name": "பொறையுடைமை (Patience)",
+    "range": [
+      151,
+      160
+    ]
+  },
+  "17": {
+    "name": "அழுக்காறாமை (Freedom from Envy)",
+    "range": [
+      161,
+      170
+    ]
+  },
+  "18": {
+    "name": "வெஃகாமை (Not Coveting)",
+    "range": [
+      171,
+      180
+    ]
+  },
+  "19": {
+    "name": "புறங்கூறாமை (Not Speaking Ill of Others)",
+    "range": [
+      181,
+      190
+    ]
+  },
+  "20": {
+    "name": "பயனில சொல்லாமை (Avoiding Useless Words)",
+    "range": [
+      191,
+      200
+    ]
+  },
+  "21": {
+    "name": "தீவினையச்சம் (Fear of Evil Deeds)",
+    "range": [
+      201,
+      210
+    ]
+  },
+  "22": {
+    "name": "ஒப்புரவறிதல் (Charity)",
+    "range": [
+      211,
+      220
+    ]
+  },
+  "23": {
+    "name": "ஈகை (Liberality)",
+    "range": [
+      221,
+      230
+    ]
+  },
+  "24": {
+    "name": "புகழ் (Fame)",
+    "range": [
+      231,
+      240
+    ]
+  },
+  "25": {
+    "name": "அருளுடைமை (Compassion)",
+    "range": [
+      241,
+      250
+    ]
+  },
+  "26": {
+    "name": "புலால் மறுத்தல் (Abstinence from Flesh)",
+    "range": [
+      251,
+      260
+    ]
+  },
+  "27": {
+    "name": "தவம் (Penance)",
+    "range": [
+      261,
+      270
+    ]
+  },
+  "28": {
+    "name": "கூடா ஒழுக்கம் (Improper Conduct)",
+    "range": [
+      271,
+      280
+    ]
+  },
+  "29": {
+    "name": "கள்ளாமை (Not Stealing)",
+    "range": [
+      281,
+      290
+    ]
+  },
+  "30": {
+    "name": "வாய்மை (Truthfulness)",
+    "range": [
+      291,
+      300
+    ]
+  },
+  "31": {
+    "name": "வெகுளாமை (Freedom from Anger)",
+    "range": [
+      301,
+      310
+    ]
+  },
+  "32": {
+    "name": "இன்னா செய்யாமை (Not Doing Evil)",
+    "range": [
+      311,
+      320
+    ]
+  },
+  "33": {
+    "name": "கொல்லாமை (Non-Killing)",
+    "range": [
+      321,
+      330
+    ]
+  },
+  "34": {
+    "name": "நிலையாமை (Impermanence)",
+    "range": [
+      331,
+      340
+    ]
+  },
+  "35": {
+    "name": "துறவு (Renunciation)",
+    "range": [
+      341,
+      350
+    ]
+  },
+  "36": {
+    "name": "மெய்யுணர்தல் (Realization of Truth)",
+    "range": [
+      351,
+      360
+    ]
+  },
+  "37": {
+    "name": "அவா அறுத்தல் (Curbing of Desire)",
+    "range": [
+      361,
+      370
+    ]
+  },
+  "38": {
+    "name": "ஊழ் (Fate)",
+    "range": [
+      371,
+      380
+    ]
+  }
+}

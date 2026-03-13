@@ -1,0 +1,219 @@
+body {
+    font-family: 'Noto Serif Tamil', serif;
+    background: linear-gradient(120deg, #fcf4ed, #e4ecf7);
+    transition: 0.3s;
+}
+
+.dark-mode .body{
+  background: #7a6859;
+}
+
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(90deg, #ca6510, #ca6510);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: white !important;
+}
+
+.dark-mode .navbar {
+    background: #7a6859;
+}
+
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(120deg, #fd9843, #fd9843);
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-weight: 700;
+    font-size: 3rem;
+}
+
+.hero p {
+    opacity: 0.9;
+}
+
+.dark-mode .hero {
+    background: #685e55;
+}
+
+
+/*--About--*/
+.about-card {
+    border-radius: 20px;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+  }
+  .about-card:hover {
+    transform: translateY(-5px);
+  }
+  .small-tamil {
+    font-size: 0.9rem;
+    line-height: 1.8;
+    color: #444;
+  }
+  .title {
+    font-weight: 700;
+    color: #2c3e50;
+  }
+  .valluvar-img {
+    max-width: 180px;
+    border-radius: 50%;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  }
+
+/*Icon*/
+
+.icon-box {
+            font-size: 40px;
+            color: #6366f1;
+            margin-bottom: 15px;
+}
+
+
+/*Aram, porul, Imbam*/
+
+.card {
+    border: none;
+    border-radius: 20px;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+
+.gradient-card {
+  border: 3px solid;
+  border-image: linear-gradient(45deg, #ff7a18, #ffb347) 1;
+  border-radius: 16px;
+}
+
+.kural-card {
+  transition: 0.3s;
+}
+
+.kural-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.tamil {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.english {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Luxury Card*/
+
+:root {
+  --primary-color: #1e3a8a;
+  /* Royal Blue */
+  --secondary-color: #fbbf24;
+  /* Gold */
+  --accent-color: #f3f4f6;
+  /* Soft Gray */
+  --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+  --glass-bg: #fff;
+  --glass-border: rgba(146, 115, 57, 0.3);
+}
+
+
+.verified-badge {
+  background: var(--secondary-color);
+  color: #1e3a8a;
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 30px;
+  transition: all 0.4s ease;
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.glass-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(251, 191, 36, 0.2);
+  border-color: var(--secondary-color);
+}
+
+.section {
+  padding: 80px 0;
+  position: relative;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  text-align: center;
+  color: var(--secondary-color);
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: var(--secondary-color);
+  border-radius: 2px;
+}
+
+.trust-badge {
+  background: var(--glass-bg);
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid var(--glass-border);
+}
+
+.trust-badge:hover {
+  background: rgba(251, 191, 36, 0.1);
+  transform: scale(1.05);
+}
+
+.progress-bar {
+  background: var(--secondary-color);
+  border-radius: 10px;
+}
+
+
+
+/* Footer */
+footer {
+    background: #111;
+    color: #aaa;
+    padding: 30px 0;
+    text-align: center;
+}
